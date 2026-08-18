@@ -1,0 +1,34 @@
+{
+	"name": "unirate-api",
+	"description": "Official D client for the UniRate API — free currency exchange rates, historical data, and VAT rates.",
+	"authors": [
+		"Unirate Team"
+	],
+	"homepage": "https://github.com/UniRate-API/unirate-api-d",
+	"license": "MIT",
+	"copyright": "Copyright © 2026 Unirate Team",
+	"targetType": "library",
+	"sourcePaths": [
+		"source"
+	],
+	"importPaths": [
+		"source"
+	],
+	"dependencies": {
+	},
+	"configurations": [
+		{
+			"name": "library",
+			"targetType": "library"
+		},
+		{
+			"name": "example",
+			"targetType": "executable",
+			"targetName": "unirate-example",
+			"sourceFiles": [
+				"examples/basic.d"
+			],
+			"mainSourceFile": "examples/basic.d"
+		}
+	]
+}
